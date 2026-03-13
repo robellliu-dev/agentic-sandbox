@@ -96,3 +96,10 @@ Agent competitions and benchmarking
 ## License
 
 Apache 2.0
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-13
